@@ -6,4 +6,5 @@ Welcome to the web-monitoring ideation docs, these are mostly historical:
 
 Other historical docs:
 
-- [Archive layout & xml format](https://github.com/edgi-govdata-archiving/web-monitoring/wiki/Archive-layout-&-xml-format)
+- [Archive layout & xml format 2017-02-??](https://github.com/edgi-govdata-archiving/web-monitoring/wiki/Archive-layout-&-xml-format)
+- [Pagefreezer API 2017-02-03](https://github.com/edgi-govdata-archiving/web-monitoring/wiki/Pagefreezer-API-2017-02-03)
